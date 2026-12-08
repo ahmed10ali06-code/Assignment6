@@ -24,14 +24,14 @@
     //Class are better because of inheritance, it's easier to inherit member or state rather than copy the same code over and over and if we wantt to edit property we can edit in one place and evey child will be edited  
     #endregion
     #region Q2
-    public class Shipment
-    {
-        public string TrackingCode { get; set; }
-    }
-    public class ExpressShipment: Shipment
-    {
-        public decimal ExtraFee { get; set; }
-    }
+    //public class Shipment
+    //{
+    //    public string TrackingCode { get; set; }
+    //}
+    //public class ExpressShipment: Shipment
+    //{
+    //    public decimal ExtraFee { get; set; }
+    //}
     //A- parent class: Shipment
     //B- Child class: ExpressShipment
     //C- members are inherited by ExpressShipment: string TrackingCode 
