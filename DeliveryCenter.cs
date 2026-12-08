@@ -90,6 +90,7 @@ namespace Assignment6
             {
                 shipments[i].PrintShipment();
                 Console.WriteLine("------------------");
+
             }
         }
 
