@@ -6,8 +6,23 @@ namespace Assignment6
 {
     internal class DeliveryCenter
     {
- 
-        private Shipment[] shipments = new Shipment[10];
+        private string centerName;
+        public string CenterName
+        {
+            get
+            {
+                return centerName;
+            }
+            set
+            {
+                if (!string.IsNullOrWhiteSpace(value))
+                {
+
+                    centerName = value;
+                }
+            }
+        }
+        private Shipment[] shipments = new Shipment[20];
         public Shipment this[int index]
         {
             get
@@ -57,5 +72,26 @@ namespace Assignment6
             }
             return false;
         }
+        public bool RemoveShipment(Shipment shipment)
+        {
+            for(int i =0; i < shipments.Length; i++)
+            {
+                if (shipment!= null && shipments[i] == shipment)
+                {
+                    shipments[i] = null;
+                    return true;
+                }
+            }
+            return false;
+        }
+        public void PrintAllShipments()
+        {
+            for (int i = 0; i < shipments.Length; i++)
+            {
+                shipments[i].PrintShipment();
+                Console.WriteLine("------------------");
+            }
+        }
+
     }
 }
