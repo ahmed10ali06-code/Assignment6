@@ -88,8 +88,12 @@ namespace Assignment6
         {
             for (int i = 0; i < shipments.Length; i++)
             {
+                if(shipments[i] != null)
+                {
+
                 shipments[i].PrintShipment();
                 Console.WriteLine("------------------");
+                }
 
             }
         }
